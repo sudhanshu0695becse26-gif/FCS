@@ -1,0 +1,15 @@
+$ git remote -v
+origin  https://github.com/USERNAME/github-sync-demo.git (fetch)
+origin  https://github.com/USERNAME/github-sync-demo.git (push)
+$ git push -u origin main
+Enumerating objects: ...
+Writing objects: 100% ...
+branch 'main' set up to track 'origin/main'.
+$ git clone "$REMOTE_URL" cloned_project
+Cloning into 'cloned_project'...
+$ git log --oneline
+abc1234 feat: Initial project setup
+$ git pull origin main
+Already up to date.
+
+Exact push/clone output depends on your GitHub account, authentication and repository.

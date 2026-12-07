@@ -1,0 +1,15 @@
+$ gcc -Wall -Wextra hello.c -o hello
+$ ./hello
+Hello
+
+$ make
+gcc -Wall -Wextra -std=c11 -c main.c
+gcc -Wall -Wextra -std=c11 -c add.c
+gcc -Wall -Wextra -std=c11 -c sub.c
+gcc -Wall -Wextra -std=c11 -c mul.c
+gcc -Wall -Wextra -std=c11 -o test.exe main.o add.o sub.o mul.o
+$ ./test.exe
+Welcome to main
+sum is 7
+sub is 1
+mul is 6

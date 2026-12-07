@@ -1,0 +1,12 @@
+$ pwd
+/home/student
+$ ls
+$ mkdir -p cloudlab
+$ cd cloudlab
+$ echo "Hello Cloud" > test.txt
+$ cat test.txt
+Hello Cloud
+
+IaaS: create/access the VM in the cloud console.
+PaaS: explore application deployment using Google App Engine.
+SaaS: create and share a document using Google Docs.

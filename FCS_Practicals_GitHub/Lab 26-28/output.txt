@@ -1,0 +1,15 @@
+$ pwd
+/home/student
+$ ls
+$ mkdir -p lab && cd lab
+$ echo "Virtualization Lab" > test.txt
+$ cat test.txt
+Virtualization Lab
+$ uname -a
+Linux ubuntu-lab 6.x.x-generic #1 SMP x86_64 GNU/Linux
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       500Mi       900Mi        10Mi       500Mi       1.3Gi
+Swap:             0B          0B          0B
+
+System values vary based on the VM configuration.

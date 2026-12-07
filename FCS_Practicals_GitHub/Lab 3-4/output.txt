@@ -1,0 +1,14 @@
+$ pwd
+/tmp/tmp.XXXXXX
+$ mkdir -p linux_lab/docs && cd linux_lab
+$ cp -v sample.txt docs/sample_backup.txt
+'sample.txt' -> 'docs/sample_backup.txt'
+$ mv -v sample.txt primary.txt
+renamed 'sample.txt' -> 'primary.txt'
+$ cat -n primary.txt
+     1  Line 1: Linux system administration
+     2  Line 2: Command line interface basics
+$ whereis ls
+ls: /usr/bin/ls /usr/share/man/man1/ls.1.gz
+$ whatis cat
+cat (1) - concatenate files and print on the standard output

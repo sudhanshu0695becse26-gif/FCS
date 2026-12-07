@@ -1,0 +1,16 @@
+$ gcc -Wall fork_demo.c -o fork_demo && ./fork_demo
+[PARENT] PID: 1200 | Spawned Child PID: 1201
+[CHILD] PID: 1201 | Parent PID (PPID): 1200
+
+$ gcc -Wall exec_demo.c -o exec_demo && ./exec_demo
+[PARENT] Child spawned. Parent continuing execution...
+[CHILD] Replacing process image with 'ls -l'...
+(total listing depends on current directory)
+
+$ gcc -Wall wait_demo.c -o wait_demo && ./wait_demo
+[PARENT] Waiting for child (PID: 1205) to complete...
+[CHILD] Working... sleeping for 2 seconds.
+[CHILD] Exiting with status code 42.
+[PARENT] Child PID 1205 finished normally with exit code: 42
+
+PIDs and listing details vary on each run.

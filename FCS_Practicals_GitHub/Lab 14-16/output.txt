@@ -1,0 +1,16 @@
+$ git status --short
+?? README.md
+?? app.js
+$ git add . && git status --short
+A  README.md
+A  app.js
+$ git commit -m "Initial commit: Add README.md and app.js"
+[main (root-commit) abc1234] Initial commit: Add README.md and app.js
+ 2 files changed, 2 insertions(+)
+$ git diff
++This lab covers basic Git operations.
+$ git log --oneline
+def5678 docs: Update README with lab summary
+abc1234 Initial commit: Add README.md and app.js
+
+Commit hashes are examples and will differ.

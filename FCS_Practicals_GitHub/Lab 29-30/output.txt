@@ -1,0 +1,13 @@
+$ vmstat 1 3
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 1  0      0  ...    ...    ...     0    0     1     2  100  200  3  1 95  1  0
+ 0  0      0  ...    ...    ...     0    0     0     0  110  210  2  1 97  0  0
+ 0  0      0  ...    ...    ...     0    0     0     0  105  205  1  1 98  0  0
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       1.2Gi       5.1Gi        20Mi       1.4Gi       6.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+top, htop, iostat, memory and CPU values are live and machine-dependent.

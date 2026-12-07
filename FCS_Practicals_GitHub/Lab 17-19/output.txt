@@ -1,0 +1,16 @@
+$ ls -l notes data
+data:
+-rw-r--r-- 1 student student 38 dataset1.csv
+-rw-r--r-- 1 student student 38 day1_backup.txt
+notes:
+-rw-r--r-- 1 student student 38 day1.txt
+-rw-r--r-- 1 student student 38 day2_archived.txt
+$ cat notes/day1.txt
+Linux CLI Fundamentals - Day 1 Notes
+$ cat -n notes/day1.txt notes/day2_archived.txt
+     1  Linux CLI Fundamentals - Day 1 Notes
+     2  Linux CLI Fundamentals - Day 2 Notes
+$ whatis cp
+cp (1) - copy files and directories
+
+System file listings and man-page results depend on the Linux distribution.

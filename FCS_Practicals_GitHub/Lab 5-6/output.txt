@@ -1,0 +1,11 @@
+Current directory: /tmp/tmp.XXXXXX
+mkdir: created directory 'app'
+mkdir: created directory 'app/build'
+mkdir: created directory 'app/build/logs'
+mkdir: created directory 'app/build/logs/2026'
+Logical path: /tmp/tmp.XXXXXX/app
+Physical path: /tmp/tmp.XXXXXX/app
+rmdir: removing directory, 'app/build/logs/2026'
+rmdir: removing directory, 'app/build/logs'
+rmdir: removing directory, 'app/build'
+rmdir: removing directory, 'app'
